@@ -1,0 +1,22 @@
+name: Chat
+targets:
+  Chat:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources: [Sources]
+    scheme: {}
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Мессенджер
+        CFBundleDevelopmentRegion: ru
+        UILaunchScreen: {}
+        NSAppTransportSecurity: {NSAllowsLocalNetworking: true}
+        NSLocalNetworkUsageDescription: Подключение к серверу сообщений в вашей сети
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.chat
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
